@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jv Team</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">🥋</div>
+            <h1>Academia Jv Team</h1>
+            <p>A Força do Jiu-Jitsu em Suas Mãos</p>
+        </header>
+
+        <section class="section-box">
+            <h3>Matrícula / Aula Experimental</h3>
+            <div class="form-group">
+                <input type="text" id="nome" placeholder="Seu Nome Completo">
+                <select id="faixa">
+                    <option value="Branca">Faixa Branca</option>
+                    <option value="Azul">Faixa Azul</option>
+                    <option value="Roxa">Faixa Roxa</option>
+                    <option value="Marrom">Faixa Marrom</option>
+                    <option value="Preta">Faixa Preta</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="section-box">
+            <h3>Escolha seu Treino:</h3>
+            <div class="agenda-grid" id="agenda">
+                <div class="card" onclick="selecionar(this)">
+                    <strong>07:00</strong>
+                    <span>Matinal (Gi)</span>
+                </div>
+                <div class="card" onclick="selecionar(this)">
+                    <strong>12:00</strong>
+                    <span>No-Gi (Sem Kimono)</span>
+                </div>
+                <div class="card" onclick="selecionar(this)">
+                    <strong>18:00</strong>
+                    <span>Kids / Juvenil</span>
+                </div>
+                <div class="card" onclick="selecionar(this)">
+                    <strong>19:30</strong>
+                    <span>Adulto Iniciante</span>
+                </div>
+                <div class="card" onclick="selecionar(this)">
+                    <strong>21:00</strong>
+                    <span>Competição</span>
+                </div>
+            </div>
+        </section>
+
+        <button id="confirmar">Confirmar Agendamento</button>
+        <div id="status"></div>
+
+        <div class="contato-direto">
+            <p>Fale direto com o Líder:</p>
+            <div class="botoes-sociais">
+                <a href="https://wa.me/5521972764530?text=Oss!%20Quero%20saber%20sobre%20as%20aulas" target= "_blank"class="btn-social whatsapp">
+                    whatsapp
+                    
+                </a>
+                <a href="https://instagram.com/https://www.instagram.com/joaovictorbjj2/" target="_blank" class="btn-social instagram">
+                    Instagram
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank">
+        W
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

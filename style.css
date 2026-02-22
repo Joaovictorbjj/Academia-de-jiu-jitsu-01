@@ -1,0 +1,124 @@
+/* Configurações Globais */
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial Black', sans-serif;
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #121212;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo { font-size: 50px; }
+h1 { color: #f1c40f; letter-spacing: 2px; }
+header p { color: #aaa; font-size: 0.9rem; margin-top: 5px; }
+
+.section-box { margin-bottom: 25px; }
+h3 { margin-bottom: 15px; font-size: 1rem; color: #f1c40f; text-transform: uppercase; }
+
+/* Formulário */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select {
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #1a1a1a;
+    color: white;
+}
+
+/* FLEXBOX - Grade de Horários */
+.agenda-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card {
+    flex: 1 1 calc(50% - 10px);
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.card:hover { border-color: #f1c40f; }
+.card.selecionado { background: #f1c40f; color: #000; }
+.card strong { display: block; font-size: 1.1rem; }
+.card span { font-size: 0.75rem; font-family: sans-serif; }
+
+/* Botões */
+#confirmar {
+    width: 100%;
+    padding: 18px;
+    background: #f1c40f;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.botoes-sociais {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-social {
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.whatsapp { background: #25d366; }
+.instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+
+#status {
+    margin-top: 15px;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+/* Botão Flutuante */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    width: 60px; height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
